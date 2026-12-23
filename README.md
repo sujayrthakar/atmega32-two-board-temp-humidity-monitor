@@ -2,7 +2,7 @@
 
 One ATmega32 reads a DHT22 sensor and sends the values over UART to a second ATmega32, which shows them on a 16x2 LCD.
 
-![Final perfboard build](images/perfboard.jpg)
+![Final perfboard build](perfboard.jpg)
 
 ## Components
 - 2 × ATmega32A (DIP-40)
@@ -62,9 +62,9 @@ Pin numbers are physical DIP-40 pins.
 Libraries: Adafruit DHT sensor library, LiquidCrystal.
 
 ## Breadboard testing
-![Board 1 test](images/board1-test.jpg)
-![Both boards without LCD](images/both-boards-test.jpg)
-![Complete breadboard prototype](images/breadboard-full.jpg)
+![Board 1 test](board1-test.jpg)
+![Both boards without LCD](both-boards-test.jpg)
+![Complete breadboard prototype](breadboard-full.jpg)
 
 ## Code
 - [Board1_DHT22.ino](Board1_DHT22/Board1_DHT22.ino)
